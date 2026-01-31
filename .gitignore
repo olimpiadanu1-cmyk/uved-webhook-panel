@@ -1,0 +1,4 @@
+node_modules/
+results.json
+.DS_Store
+npm-debug.log

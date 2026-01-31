@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uved Webhook Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-overlay"></div>
+    <div class="panel-container">
+        <header>
+            <h1 class="glow-text">UVED RESULTS</h1>
+            <p class="subtitle">Панель управления результатами опросов</p>
+        </header>
+
+        <main>
+            <div class="stats-grid">
+                <div class="stat-card glass">
+                    <span class="stat-label">Всего голосов</span>
+                    <span id="total-votes" class="stat-value">0</span>
+                </div>
+                <div class="stat-card glass pulse">
+                    <span class="stat-label">Статус сервера</span>
+                    <span class="stat-value online">LIVE</span>
+                </div>
+            </div>
+
+            <div class="logs-container glass">
+                <div class="logs-header">
+                    <h2>Последние ответы</h2>
+                    <button id="refresh-btn" class="refresh-btn">Обновить</button>
+                </div>
+                <div id="logs-list" class="logs-list">
+                    <!-- Logs will appear here -->
+                    <div class="loading">Ожидание данных...</div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
